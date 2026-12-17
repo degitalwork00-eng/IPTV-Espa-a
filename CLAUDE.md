@@ -4,7 +4,7 @@ Site statique généré en Python. Skill : iptv-website-master (images : iptv-im
 
 ## Règles
 - Ne jamais modifier le HTML généré à la main. Modifier `site-config.json`, `content/pages/*.html`, `assets/site.css`, `assets/site.js` ou `tools/build.py`, puis lancer `python3 tools/build.py` et `python3 tools/check.py`.
-- Domaine : https://iptv-es.store (apex). `base_url` dans `site-config.json`. Redirection 301 www → apex dans `vercel.json`. Domaine pas encore connecté à Vercel au 17 déc. 2026 : à vérifier.
+- Domaine : https://iptv-es.store (apex). `base_url` dans `site-config.json`. Redirection 301 www → apex dans `vercel.json`. Domaine connecté à Vercel le 17 déc. 2026, vérifié live (www → apex OK).
 - Mapping validé (17 déc. 2026) : `keywords.csv` (un mot-clé = une page). Exclusions : `keywords-excluidas.csv`. Walid a confirmé LaLiga et la TDT espagnole (noms de chaînes TDT autorisés, liste dans `site-config.json` → `tdt`).
 - Focus keyword max 5 fois dans le texte visible (hors header/footer), vérifié par `tools/check.py` (compte aussi l'ordre inversé des mots-clés à 2 mots).
 - Attention : la marque « IPTV España » contient le focus de la home ; éviter de répéter la marque dans le texte de la home.
