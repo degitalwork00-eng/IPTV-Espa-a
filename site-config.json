@@ -1,0 +1,718 @@
+{
+ "brand": "IPTV España",
+ "brand_short": "IPTV",
+ "brand_accent": "España",
+ "lang": "es",
+ "locale": "es_ES",
+ "inlang": "es-ES",
+ "country": "España",
+ "domain": "iptv-es.store",
+ "base_url": "https://iptv-es.store",
+ "published": "2026-12-17",
+ "updated_label": "17 de diciembre de 2026",
+ "whatsapp": {
+  "display": "+212 727-866871",
+  "number": "212727866871"
+ },
+ "counts": {
+  "channels": "22000+",
+  "vod": "50000+",
+  "uptime": "99%"
+ },
+ "currency": "EUR",
+ "plans": {
+  "premium": {
+   "name": "Premium",
+   "quality": "HD y Full HD",
+   "offers": [
+    {
+     "months": 1,
+     "price": 14.99
+    },
+    {
+     "months": 3,
+     "price": 24.99
+    },
+    {
+     "months": 6,
+     "price": 34.99
+    },
+    {
+     "months": 12,
+     "price": 49.99,
+     "badge": "El más elegido"
+    }
+   ]
+  },
+  "diamond": {
+   "name": "Diamond 4K",
+   "quality": "4K",
+   "offers": [
+    {
+     "months": 3,
+     "price": 34.99
+    },
+    {
+     "months": 6,
+     "price": 44.99
+    },
+    {
+     "months": 12,
+     "price": 59.99
+    }
+   ]
+  }
+ },
+ "features": [
+  "{channels} canales de TV",
+  "{vod} películas y series",
+  "Calidad {quality}",
+  "Tecnología antifreeze",
+  "Disponibilidad {uptime}",
+  "1 pantalla",
+  "Soporte por WhatsApp 24/7"
+ ],
+ "payments": [
+  "Visa",
+  "Mastercard",
+  "Stripe",
+  "PayPal",
+  "Wise",
+  "Taptap Send"
+ ],
+ "trial": "Prueba gratis 24h por WhatsApp",
+ "refund": {
+  "short": "Reembolso total durante el primer mes, 50 % entre el 1.º y el 2.º mes",
+  "full": "Reembolso total si lo solicitas dentro del mes siguiente a la compra, reembolso del 50 % entre el primer y el segundo mes, y ningún reembolso pasados 2 meses. La solicitud se hace por WhatsApp."
+ },
+ "legal": {
+  "publisher": "IPTV España",
+  "address": "48, Lot Al Mamounia, Route de Sefrou, 30060 Fès, Marruecos",
+  "host_name": "Vercel Inc.",
+  "host_address": "340 S Lemon Ave #4133, Walnut, CA 91789, USA"
+ },
+ "reviews": [
+  {
+   "name": "Jimmy",
+   "text": [
+    "Está impecable 👌 Sin problemas",
+    "Gracias por preguntar cómo va todo"
+   ]
+  },
+  {
+   "name": "Ahmad",
+   "text": [
+    "Hola a todos, solo quería daros las gracias por el servicio IPTV que me habéis proporcionado.",
+    "Una calidad increíble, de verdad lo estoy disfrutando.",
+    "Puedo ver todos mis programas favoritos y el streaming va muy fluido, lo agradezco."
+   ]
+  },
+  {
+   "name": "Angeline",
+   "text": [
+    "Ahora veo todos los canales.",
+    "El mejor servicio, sin duda, gracias de nuevo."
+   ]
+  }
+ ],
+ "tdt": [
+  "La 1",
+  "La 2",
+  "24h",
+  "Clan",
+  "Teledeporte",
+  "Antena 3",
+  "laSexta",
+  "Neox",
+  "Nova",
+  "Mega",
+  "Atreseries",
+  "Telecinco",
+  "Cuatro",
+  "FDF",
+  "Energy",
+  "Divinity",
+  "DMAX",
+  "Trece"
+ ],
+ "nav": [
+  [
+   "Inicio",
+   "/"
+  ],
+  [
+   "Precios",
+   "/precios/"
+  ],
+  [
+   "Canales",
+   "/canales/"
+  ],
+  [
+   "Instalación",
+   "/instalacion/"
+  ],
+  [
+   "Guías",
+   "/guias/"
+  ],
+  [
+   "Blog",
+   "/blog/"
+  ]
+ ],
+ "footer": {
+  "Servicio": [
+   [
+    "Precios IPTV",
+    "/precios/"
+   ],
+   [
+    "Prueba IPTV gratis",
+    "/prueba-gratis/"
+   ],
+   [
+    "Mejores IPTV España",
+    "/mejor-iptv-espana/"
+   ],
+   [
+    "Canales IPTV España",
+    "/canales/"
+   ],
+   [
+    "Preguntas frecuentes",
+    "/preguntas-frecuentes/"
+   ]
+  ],
+  "Guías": [
+   [
+    "Instalación IPTV",
+    "/instalacion/"
+   ],
+   [
+    "IPTV Smarters Pro",
+    "/guias/iptv-smarters-pro/"
+   ],
+   [
+    "IPTV Fire Stick",
+    "/guias/iptv-fire-stick/"
+   ],
+   [
+    "IPTV Samsung",
+    "/guias/iptv-samsung/"
+   ],
+   [
+    "Todas las guías",
+    "/guias/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ]
+  ],
+  "Legal": [
+   [
+    "Aviso legal",
+    "/aviso-legal/"
+   ],
+   [
+    "Términos y condiciones",
+    "/terminos/"
+   ],
+   [
+    "Privacidad",
+    "/privacidad/"
+   ],
+   [
+    "Reembolso",
+    "/reembolso/"
+   ]
+  ]
+ },
+ "images": {
+  "home-hero": {
+   "src": "/assets/img/home-hero-iptv-es-0025-1280.webp",
+   "w": 1280,
+   "h": 720,
+   "srcset": [
+    [
+     "/assets/img/home-hero-iptv-es-0025-1920.webp",
+     1920
+    ],
+    [
+     "/assets/img/home-hero-iptv-es-0025-1280.webp",
+     1280
+    ],
+    [
+     "/assets/img/home-hero-iptv-es-0025-960.webp",
+     960
+    ]
+   ],
+   "alt": "Familia viendo fútbol en una gran Smart TV en el salón con IPTV España",
+   "image_id": "IPTV-ES-0025",
+   "mobile": {
+    "src": "/assets/img/home-hero-m-iptv-es-0024-720.webp",
+    "w": 720,
+    "h": 900,
+    "image_id": "IPTV-ES-0024",
+    "srcset": "/assets/img/home-hero-m-iptv-es-0024-720.webp 720w, /assets/img/home-hero-m-iptv-es-0024-1080.webp 1080w"
+   },
+   "sizes": "100vw"
+  },
+  "home-sport": {
+   "src": "/assets/img/home-sport-iptv-es-0002-800.webp",
+   "w": 800,
+   "h": 450,
+   "srcset": [
+    [
+     "/assets/img/home-sport-iptv-es-0002-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/home-sport-iptv-es-0002-800.webp",
+     800
+    ]
+   ],
+   "alt": "Partido de fútbol europeo en directo en una televisión con IPTV España",
+   "image_id": "IPTV-ES-0002",
+   "sizes": "(max-width: 900px) 100vw, 600px"
+  },
+  "home-devices": {
+   "src": "/assets/img/home-devices-iptv-es-0003-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/home-devices-iptv-es-0003-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/home-devices-iptv-es-0003-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/home-devices-iptv-es-0003-800.webp",
+     800
+    ]
+   ],
+   "alt": "Móvil, tableta, Fire TV Stick y mando para ver IPTV España en cualquier pantalla",
+   "image_id": "IPTV-ES-0003"
+  },
+  "canales": {
+   "src": "/assets/img/canales-iptv-es-0004-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/canales-iptv-es-0004-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/canales-iptv-es-0004-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/canales-iptv-es-0004-800.webp",
+     800
+    ]
+   ],
+   "alt": "Mando apuntando a una Smart TV con la lista de canales IPTV España por categorías",
+   "image_id": "IPTV-ES-0004"
+  },
+  "fire": {
+   "src": "/assets/img/fire-iptv-es-0005-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/fire-iptv-es-0005-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/fire-iptv-es-0005-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/fire-iptv-es-0005-800.webp",
+     800
+    ]
+   ],
+   "alt": "Mano conectando un Fire TV Stick al puerto HDMI para instalar IPTV en Fire Stick",
+   "image_id": "IPTV-ES-0005"
+  },
+  "prueba": {
+   "src": "/assets/img/prueba-iptv-es-0006-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/prueba-iptv-es-0006-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/prueba-iptv-es-0006-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/prueba-iptv-es-0006-800.webp",
+     800
+    ]
+   ],
+   "alt": "Hombre en el sofá pidiendo su IPTV prueba gratis con el móvil frente a la tele",
+   "image_id": "IPTV-ES-0006"
+  },
+  "smarters": {
+   "src": "/assets/img/smarters-iptv-es-0007-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/smarters-iptv-es-0007-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/smarters-iptv-es-0007-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/smarters-iptv-es-0007-800.webp",
+     800
+    ]
+   ],
+   "alt": "Decodificador Android bajo una Smart TV con IPTV Smarters Pro y sus categorías",
+   "image_id": "IPTV-ES-0007"
+  },
+  "pc": {
+   "src": "/assets/img/pc-iptv-es-0008-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/pc-iptv-es-0008-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/pc-iptv-es-0008-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/pc-iptv-es-0008-800.webp",
+     800
+    ]
+   ],
+   "alt": "Portátil mostrando un partido en directo para ver IPTV en PC",
+   "image_id": "IPTV-ES-0008"
+  },
+  "android": {
+   "src": "/assets/img/android-iptv-es-0009-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/android-iptv-es-0009-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/android-iptv-es-0009-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/android-iptv-es-0009-800.webp",
+     800
+    ]
+   ],
+   "alt": "Mujer viendo la tele en su móvil y tableta con IPTV en Android",
+   "image_id": "IPTV-ES-0009"
+  },
+  "tivimate": {
+   "src": "/assets/img/tivimate-iptv-es-0010-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/tivimate-iptv-es-0010-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/tivimate-iptv-es-0010-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/tivimate-iptv-es-0010-800.webp",
+     800
+    ]
+   ],
+   "alt": "Smart TV con una guía de programación en rejilla como en TiviMate IPTV Player",
+   "image_id": "IPTV-ES-0010"
+  },
+  "samsung": {
+   "src": "/assets/img/samsung-iptv-es-0011-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/samsung-iptv-es-0011-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/samsung-iptv-es-0011-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/samsung-iptv-es-0011-800.webp",
+     800
+    ]
+   ],
+   "alt": "Persona buscando la app IPTV en la tienda de aplicaciones de una Smart TV Samsung",
+   "image_id": "IPTV-ES-0011"
+  },
+  "lg": {
+   "src": "/assets/img/lg-iptv-es-0012-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/lg-iptv-es-0012-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/lg-iptv-es-0012-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/lg-iptv-es-0012-800.webp",
+     800
+    ]
+   ],
+   "alt": "Mando con puntero sobre el menú de ajustes de una Smart TV para instalar IPTV en LG",
+   "image_id": "IPTV-ES-0012"
+  },
+  "nofunciona": {
+   "src": "/assets/img/nofunciona-iptv-es-0013-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/nofunciona-iptv-es-0013-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/nofunciona-iptv-es-0013-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/nofunciona-iptv-es-0013-800.webp",
+     800
+    ]
+   ],
+   "alt": "Hombre revisando el router porque IPTV Smarters Pro no funciona y la imagen se congela",
+   "image_id": "IPTV-ES-0013"
+  },
+  "quees": {
+   "src": "/assets/img/quees-iptv-es-0014-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/quees-iptv-es-0014-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/quees-iptv-es-0014-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/quees-iptv-es-0014-800.webp",
+     800
+    ]
+   ],
+   "alt": "Router wifi enviando la señal a una tele con canales para explicar qué es el IPTV",
+   "image_id": "IPTV-ES-0014"
+  },
+  "m3u": {
+   "src": "/assets/img/m3u-iptv-es-0015-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/m3u-iptv-es-0015-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/m3u-iptv-es-0015-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/m3u-iptv-es-0015-800.webp",
+     800
+    ]
+   ],
+   "alt": "Portátil con una lista M3U y una tele con canales IPTV al fondo",
+   "image_id": "IPTV-ES-0015"
+  },
+  "precios": {
+   "src": "/assets/img/precios-iptv-es-0016-800.webp",
+   "w": 800,
+   "h": 500,
+   "srcset": [
+    [
+     "/assets/img/precios-iptv-es-0016-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/precios-iptv-es-0016-800.webp",
+     800
+    ]
+   ],
+   "alt": "Mujer pagando con tarjeta desde el móvil para comprar IPTV en el sofá",
+   "image_id": "IPTV-ES-0016"
+  },
+  "mejor": {
+   "src": "/assets/img/mejor-iptv-es-0017-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/mejor-iptv-es-0017-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/mejor-iptv-es-0017-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/mejor-iptv-es-0017-800.webp",
+     800
+    ]
+   ],
+   "alt": "Pareja comparando en una tableta los mejores IPTV España con una tele 4K al fondo",
+   "image_id": "IPTV-ES-0017"
+  },
+  "instalacion": {
+   "src": "/assets/img/instalacion-iptv-es-0018-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/instalacion-iptv-es-0018-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/instalacion-iptv-es-0018-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/instalacion-iptv-es-0018-800.webp",
+     800
+    ]
+   ],
+   "alt": "Smart TV instalando una aplicación con barra de progreso, mejor reproductor IPTV",
+   "image_id": "IPTV-ES-0018"
+  },
+  "decodificador": {
+   "src": "/assets/img/decodificador-iptv-es-0019-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/decodificador-iptv-es-0019-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/decodificador-iptv-es-0019-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/decodificador-iptv-es-0019-800.webp",
+     800
+    ]
+   ],
+   "alt": "Decodificador IPTV con mando, cable HDMI y cargador sobre una mesa",
+   "image_id": "IPTV-ES-0019"
+  },
+  "codigos": {
+   "src": "/assets/img/codigos-iptv-es-0020-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/codigos-iptv-es-0020-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/codigos-iptv-es-0020-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/codigos-iptv-es-0020-800.webp",
+     800
+    ]
+   ],
+   "alt": "Pantalla de inicio de sesión con teclado en la tele para introducir los códigos IPTV",
+   "image_id": "IPTV-ES-0020"
+  },
+  "smartiptv": {
+   "src": "/assets/img/smartiptv-iptv-es-0021-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/smartiptv-iptv-es-0021-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/smartiptv-iptv-es-0021-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/smartiptv-iptv-es-0021-800.webp",
+     800
+    ]
+   ],
+   "alt": "Smart TV cargando una lista en Smart IPTV con un portátil al lado",
+   "image_id": "IPTV-ES-0021"
+  },
+  "home-films": {
+   "src": "/assets/img/home-films-iptv-es-0022-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/home-films-iptv-es-0022-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/home-films-iptv-es-0022-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/home-films-iptv-es-0022-800.webp",
+     800
+    ]
+   ],
+   "alt": "Salón con una gran tele mostrando películas y series bajo demanda",
+   "image_id": "IPTV-ES-0022"
+  },
+  "futbol": {
+   "src": "/assets/img/futbol-iptv-es-0023-1200.webp",
+   "w": 1200,
+   "h": 675,
+   "srcset": [
+    [
+     "/assets/img/futbol-iptv-es-0023-1600.webp",
+     1600
+    ],
+    [
+     "/assets/img/futbol-iptv-es-0023-1200.webp",
+     1200
+    ],
+    [
+     "/assets/img/futbol-iptv-es-0023-800.webp",
+     800
+    ]
+   ],
+   "alt": "Dos amigos viendo fútbol europeo en el salón con IPTV fútbol",
+   "image_id": "IPTV-ES-0023"
+  }
+ }
+}

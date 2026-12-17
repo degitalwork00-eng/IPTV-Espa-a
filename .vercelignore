@@ -1,0 +1,11 @@
+tools/
+content/
+static/
+site-config.json
+keywords.csv
+keywords-excluidas.csv
+CLAUDE.md
+README.md
+.generated
+*.py
+images-licences/
