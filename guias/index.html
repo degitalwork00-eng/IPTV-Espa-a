@@ -535,7 +535,7 @@ if(pop){pop.addEventListener('click',function(e){if(e.target===pop||e.target.clo
 pop.querySelectorAll('.wa-opt').forEach(function(a){a.addEventListener('click',function(){setTimeout(closePop,50)})});
 d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden)closePop()});
 var auto=function(){if(store('waShown'))return window.removeEventListener('scroll',auto);var h=d.documentElement.scrollHeight-window.innerHeight;if(h>400&&window.scrollY/h>=.7){window.removeEventListener('scroll',auto);openPop(true)}};
-window.addEventListener('scroll',auto,{passive:true});}
+if(location.pathname==='/'||location.pathname==='/index.html')window.addEventListener('scroll',auto,{passive:true});}
 // sticky trial bar: after hero, hidden over pricing / trial band / footer
 var st=d.getElementById('sticky'),hero=d.getElementById('hero');
 if(st&&'IntersectionObserver' in window){var past=false,blockers=new Set();
