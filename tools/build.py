@@ -36,6 +36,14 @@ def wa_url(msg):
     return f"https://wa.me/{WA}?text=" + urllib.parse.quote(msg)
 
 
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def es_date(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d} de {MESES[m - 1]} de {y}"
+
+
 def dur_txt(m):
     return "1 mes" if m == 1 else f"{m} meses"
 
@@ -420,7 +428,7 @@ def page_hero(meta):
     pic = img(meta.get("image", ""), "ph-media", eager=True)
     date = ""
     if meta.get("type") in ("article", "guide"):
-        date = f'<p class="meta-line">Actualizado el {CFG["updated_label"]} · lectura de {meta.get("read", 6)} min</p>'
+        date = f'<p class="meta-line">Actualizado el {es_date(meta.get("updated", CFG["published"]))} · lectura de {meta.get("read", 6)} min</p>'
     ctas = ""
     if meta.get("type") not in ("legal",):
         ctas = (f'<div class="ph-cta"><a class="btn btn-cta" href="/precios/">Ver precios {ui("arrow")}</a>'
